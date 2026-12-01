@@ -82,6 +82,7 @@ I ship practical software for operations teams: Playwright/Selenium scrapers, Go
 
 | Project | What it is | Keywords |
 |:--|:--|:--|
+| [PTCL Dialer](https://github.com/mafzalkalwardev/ptcl-dialer) | A Windows dialer that calls Pakistani numbers through the PTCL landline on the modem phone jack. | `windows` `dialer` `ptcl` `csharp` `wpf` |
 | [Google Voice Dispatch Agent](https://github.com/mafzalkalwardev/google-voice-dispatch-agent) | Live AI outbound calling console for Google Voice with STT, LLM, TTS, FastAPI operator UI, and CRM logging. | `google-voice` `auto-dialer` `fastapi` `voice-ai` |
 | [IPECS Auto Dialer](https://github.com/mafzalkalwardev/ipecs-auto-dialer) | Chrome MV3 queue dialer for UK outbound calling on iPECS Cloud. | `ipecs` `chrome-extension` `outbound-calling` |
 | [MailForge](https://github.com/mafzalkalwardev/mailforge) | Self-hosted email operations platform for verification, multi-sender campaigns, and reply workflows. | `email-automation` `smtp` `self-hosted` |
@@ -179,7 +180,7 @@ Algorithms, software engineering, databases, operating systems, computer network
 
 | Category | Repositories |
 |:--|:--|
-| Dialers and voice | [google-voice-dispatch-agent](https://github.com/mafzalkalwardev/google-voice-dispatch-agent), [ipecs-auto-dialer](https://github.com/mafzalkalwardev/ipecs-auto-dialer), [indus-transport-auto-dialer](https://github.com/mafzalkalwardev/indus-transport-auto-dialer), [tony-ai](https://github.com/mafzalkalwardev/tony-ai) |
+| Dialers and voice | [ptcl-dialer](https://github.com/mafzalkalwardev/ptcl-dialer), [google-voice-dispatch-agent](https://github.com/mafzalkalwardev/google-voice-dispatch-agent), [ipecs-auto-dialer](https://github.com/mafzalkalwardev/ipecs-auto-dialer), [indus-transport-auto-dialer](https://github.com/mafzalkalwardev/indus-transport-auto-dialer), [tony-ai](https://github.com/mafzalkalwardev/tony-ai) |
 | Email platforms | [mailforge](https://github.com/mafzalkalwardev/mailforge), [bulk-email-verifier](https://github.com/mafzalkalwardev/bulk-email-verifier), [email-verifier-pro](https://github.com/mafzalkalwardev/email-verifier-pro) |
 | Web, CRM, and SaaS | [CallAudit-X](https://github.com/mafzalkalwardev/CallAudit-X), [fiverr-lead-extractor-crm](https://github.com/mafzalkalwardev/fiverr-lead-extractor-crm), [indus-web-agency](https://github.com/mafzalkalwardev/indus-web-agency) |
 | Scrapers and data | [playwright-website-scraper-pro](https://github.com/mafzalkalwardev/playwright-website-scraper-pro), [fmcsa-safer-scraper](https://github.com/mafzalkalwardev/fmcsa-safer-scraper), [safer-carrier-extractor](https://github.com/mafzalkalwardev/safer-carrier-extractor) |
